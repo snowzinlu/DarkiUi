@@ -2,6 +2,7 @@
 > **This texture is still in its betaversion, most interfaces are not ready and everything is subject to change!**
 
 ![cover](https://cdn.modrinth.com/data/cached_images/1b75b436ab2607fac6d65a2094288f8dc32f906d.png)
+[![Darki UI (Dark + OreUi)](https://modfolio.creeperkatze.de/modrinth/project/darki-ui/downloads?color=80ffbf)](https://modrinth.com/resourcepack/darki-ui)
 # About DarkiUI
 > DarkiUI is a texture that merges the OreUI theme and adds a pleasant and fun aesthetic to the UIs you interact with!
 
